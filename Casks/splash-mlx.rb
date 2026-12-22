@@ -2,8 +2,7 @@ cask "splash-mlx" do
   version "1.8.4"
   sha256 "dacae6e179f2ab213ff98ad99d07ed539be5e6b147a3ecab64af548acc723d15"
 
-  url "https://github.com/mmmrt/splash-mlx/releases/download/v#{version}/SplashMLX-#{version}-arm64.zip",
-      verified: "github.com/mmmrt/splash-mlx/"
+  url "https://github.com/mmmrt/splash-mlx/releases/download/v#{version}/SplashMLX-#{version}-arm64.zip"
   name "SplashMLX"
   desc "Menu bar switchboard for local inference on Apple silicon"
   homepage "https://github.com/mmmrt/splash-mlx"
@@ -14,7 +13,7 @@ cask "splash-mlx" do
   end
 
   depends_on arch: :arm64
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "SplashMLX.app"
 
