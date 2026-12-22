@@ -1,2 +1,5 @@
-# homebrew-tap
-Homebrew tap for mmmrt's apps
+# mmmrt's Homebrew tap
+
+```bash
+brew install --cask mmmrt/tap/splash-mlx
+```
